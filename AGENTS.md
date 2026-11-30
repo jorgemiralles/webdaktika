@@ -1,3 +1,13 @@
+## Description
+
+Static website with information about technical online courses.
+
+## Tech stack
+
+HTML, CSS and vanilla JavaScript.
+
+## Environment
+
 ### Host and workspace
 
 - The agent runs in a Linux sandbox, with the host working tree mounted directly (direct mode). Edits, commits and branches appear on the host immediately.
