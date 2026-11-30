@@ -10,6 +10,7 @@
 - Kernel: Linux 7.0.14
 - Shell: Bash 5.2.37
 - Tools: Git 2.47.3, GitHub CLI 2.106.0, Docker 29.10.1, Python 3.14.10, uv 0.13.10
+- Package managers: APT 3.0.4 for system packages (`sudo apt-get`, no password needed); uv 0.13.10 and pip 26.3 for Python packages
 - Outbound network access is restricted by a firewall.
 
 
