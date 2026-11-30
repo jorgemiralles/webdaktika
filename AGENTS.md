@@ -15,4 +15,4 @@
 
 ## Commit style
 
-Use [Conventional Commits 1.0.0]:
+Use Conventional Commits:
