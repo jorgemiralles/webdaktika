@@ -1,10 +1,21 @@
 name: Website
 
+# Run only when published files or the pipeline change. Keep these paths in
+# sync with the "Assemble site" step.
 on:
   push:
     branches: [main]
+    paths: &site-paths
+      - index.html
+      - privacy-policy/**
+      - css/**
+      - js/**
+      - assets/**
+      - .github/workflows/pages.yml
+      - .github/scripts/check_links.py
   pull_request:
     branches: [main]
+    paths: *site-paths
   workflow_dispatch:
 
 permissions:

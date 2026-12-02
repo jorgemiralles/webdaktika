@@ -31,8 +31,8 @@ HTML, CSS and vanilla JavaScript. No framework, build step or package dependenci
 
 ## Deployment
 
-- Every push to `main` runs `.github/workflows/pages.yml`: it checks links, then deploys to GitHub Pages. Pull requests to `main` only run the check.
-- Only `index.html`, `privacy-policy/`, `css/`, `js/` and `assets/` are published. Add new top-level pages or folders to the "Assemble site" step.
+- A push to `main` runs `.github/workflows/pages.yml` only when published files or the pipeline (`pages.yml`, `check_links.py`) change: it checks links, then deploys to GitHub Pages. Pull requests to `main` with such changes only run the check. Other changes (docs, `.gitignore`) do not deploy; run the workflow by hand from the Actions tab if needed.
+- Only `index.html`, `privacy-policy/`, `css/`, `js/` and `assets/` are published. Add new top-level pages or folders to the "Assemble site" step and to the workflow's `paths` filter.
 - Run the link check locally: copy those paths into a temporary folder, then run `python3 .github/scripts/check_links.py <folder>`.
 - Custom domain: `daktika.com`, with `www.daktika.com` redirecting to it. Default address: https://jorgemiralles.github.io/webdaktika/
 - DNS is managed at Hostinger. Do not change email records (MX, SPF, DKIM, DMARC, autoconfig, autodiscover) or the `app` and `asuid` records used by Azure.
