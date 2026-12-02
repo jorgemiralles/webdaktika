@@ -93,7 +93,7 @@
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
 
-/* breakpoint.md = 48rem. CSS variables cannot be used in media queries. */
+/* breakpoint.md = 48rem, breakpoint.lg = 64rem. CSS variables cannot be used in media queries. */
 @media (min-width: 48rem) {
   :root {
     --type-display: 3.5rem;
