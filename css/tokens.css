@@ -25,10 +25,10 @@
   color-scheme: light dark;
 
   /* Color: light-dark(light, dark) */
-  --color-primary: light-dark(#163261, #8fb0e8);
+  --color-primary: light-dark(#004e9b, #8cc0f2);
   --color-accent: #d4600a;
   --color-accent-text: light-dark(#b45209, #de640a);
-  --color-accent-on-primary: light-dark(#f47a1f, #6b3105);
+  --color-accent-on-primary: light-dark(#ffb070, #6b3105);
   --color-background: light-dark(#ffffff, #0e131f);
   --color-surface: light-dark(#f5f6f9, #171e2e);
   --color-text: light-dark(#1a1f2b, #e8eaf2);
@@ -37,8 +37,8 @@
   --color-text-on-accent: #0e131f;
   --color-border: light-dark(#d8dbe6, #2e3750);
   --color-border-strong: light-dark(#6b7385, #7a849a);
-  --color-primary-hover: light-dark(#0f2447, #b0c8f0);
-  --color-focus: light-dark(#163261, #8fb0e8);
+  --color-primary-hover: light-dark(#003a75, #b3d6f7);
+  --color-focus: light-dark(#004e9b, #8cc0f2);
   --color-focus-inverse: light-dark(#ffffff, #0e131f);
 
   /* Typography */
@@ -80,8 +80,8 @@
   --border-width: 1px;
   --focus-width: 2px;
   --focus-offset: 2px;
-  --shadow-sm: 0 1px 2px light-dark(rgb(22 50 97 / 0.08), rgb(0 0 0 / 0.4));
-  --shadow-md: 0 8px 24px light-dark(rgb(22 50 97 / 0.12), rgb(0 0 0 / 0.5));
+  --shadow-sm: 0 1px 2px light-dark(rgb(0 78 155 / 0.08), rgb(0 0 0 / 0.4));
+  --shadow-md: 0 8px 24px light-dark(rgb(0 78 155 / 0.12), rgb(0 0 0 / 0.5));
 
   /* Motion */
   --motion-fast: 150ms;
