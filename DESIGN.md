@@ -15,12 +15,12 @@ Components use the same token names in both modes. Only the values change.
 
 | Token           | Light     | Dark      | Use                                        |
 | --------------- | --------- | --------- | ------------------------------------------ |
-| `color.primary` | `#163261` | `#8FB0E8` | Main buttons, links, headings              |
+| `color.primary` | `#004E9B` | `#8CC0F2` | Main buttons, links, headings              |
 | `color.accent`  | `#D4600A` | `#D4600A` | Decoration, highlights, accent backgrounds |
 | `color.success` | `#1A6B4A` | `#5CC49A` | Confirmations, completed states            |
 | `color.warning` | `#B05E0B` | `#E8A04C` | Cautions, such as a closing deadline       |
 | `color.error`   | `#C0253A` | `#F2858F` | Errors, destructive actions                |
-| `color.info`    | `#163261` | `#8FB0E8` | Neutral information (same as primary)      |
+| `color.info`    | `#004E9B` | `#8CC0F2` | Neutral information (same as primary)      |
 
 ### Text variants
 
@@ -29,7 +29,7 @@ Brand colors stay as defined above. Use these variants for text where the base c
 | Token                     | Light     | Dark      | Use                                       |
 | ------------------------- | --------- | --------- | ----------------------------------------- |
 | `color.accent-text`       | `#B45209` | `#DE640A` | Accent-colored text on page and surface   |
-| `color.accent-on-primary` | `#F47A1F` | `#6B3105` | Accent-colored text on primary            |
+| `color.accent-on-primary` | `#FFB070` | `#6B3105` | Accent-colored text on primary            |
 | `color.warning-text`      | `#A95A0B` | `#E8A04C` | Warning text on page and surface          |
 
 ### Neutrals and interaction
@@ -44,8 +44,8 @@ Brand colors stay as defined above. Use these variants for text where the base c
 | `color.text-on-accent`| `#0E131F` | `#0E131F` | Text on accent                           |
 | `color.border`        | `#D8DBE6` | `#2E3750` | Decorative dividers and card borders     |
 | `color.border-strong` | `#6B7385` | `#7A849A` | Form field borders                       |
-| `color.primary-hover` | `#0F2447` | `#B0C8F0` | Hover and pressed primary buttons        |
-| `color.focus`         | `#163261` | `#8FB0E8` | Focus ring on page and surface           |
+| `color.primary-hover` | `#003A75` | `#B3D6F7` | Hover and pressed primary buttons        |
+| `color.focus`         | `#004E9B` | `#8CC0F2` | Focus ring on page and surface           |
 | `color.focus-inverse` | `#FFFFFF` | `#0E131F` | Focus ring on primary backgrounds        |
 
 ### Contrast rules
@@ -58,8 +58,8 @@ Normal text needs a contrast ratio of at least 4.5:1. Use only these combination
 | -------------------- | ---------------- | ------------- | --------------- | ------------ |
 | `color.text`         | 16.47:1 | 15.24:1 | 15.45:1 | 13.86:1 |
 | `color.text-muted`   | 6.61:1 | 6.12:1 | 8.55:1 | 7.67:1 |
-| `color.primary`      | 12.63:1 | 11.69:1 | 8.43:1 | 7.56:1 |
-| `color.info`         | 12.63:1 | 11.69:1 | 8.43:1 | 7.56:1 |
+| `color.primary`      | 8.19:1 | 7.58:1 | 9.67:1 | 8.67:1 |
+| `color.info`         | 8.19:1 | 7.58:1 | 9.67:1 | 8.67:1 |
 | `color.success`      | 6.47:1 | 5.99:1 | 8.68:1 | 7.78:1 |
 | `color.error`        | 5.89:1 | 5.45:1 | 7.54:1 | 6.76:1 |
 | `color.warning-text` | 5.06:1 | 4.68:1 | 8.45:1 | 7.58:1 |
@@ -69,14 +69,14 @@ Normal text needs a contrast ratio of at least 4.5:1. Use only these combination
 
 | Text token                | Background            | Light | Dark |
 | ------------------------- | --------------------- | ----- | ---- |
-| `color.text-inverse`      | `color.primary`       | 12.63:1 | 8.43:1 |
-| `color.text-inverse`      | `color.primary-hover` | 15.40:1 | 10.93:1 |
+| `color.text-inverse`      | `color.primary`       | 8.19:1 | 9.67:1 |
+| `color.text-inverse`      | `color.primary-hover` | 11.28:1 | 12.26:1 |
 | `color.text-inverse`      | `color.success`       | 6.47:1 | 8.68:1 |
 | `color.text-inverse`      | `color.warning`       | 4.72:1 | 8.45:1 |
 | `color.text-inverse`      | `color.error`         | 5.89:1 | 7.54:1 |
-| `color.text-inverse`      | `color.info`          | 12.63:1 | 8.43:1 |
+| `color.text-inverse`      | `color.info`          | 8.19:1 | 9.67:1 |
 | `color.text-on-accent`    | `color.accent`        | 4.84:1 | 4.84:1 |
-| `color.accent-on-primary` | `color.primary`       | 4.60:1 | 4.62:1 |
+| `color.accent-on-primary` | `color.primary`       | 4.56:1 | 5.29:1 |
 
 #### Usage
 
@@ -162,8 +162,8 @@ Sizes assume `1rem = 16px`. Where two sizes are given, the first applies below `
 
 | Token       | Light                            | Dark                          | Use            |
 | ----------- | -------------------------------- | ----------------------------- | -------------- |
-| `shadow.sm` | `0 1px 2px rgb(22 50 97 / 0.08)` | `0 1px 2px rgb(0 0 0 / 0.4)`  | Cards          |
-| `shadow.md` | `0 8px 24px rgb(22 50 97 / 0.12)` | `0 8px 24px rgb(0 0 0 / 0.5)` | Menus, dialogs |
+| `shadow.sm` | `0 1px 2px rgb(0 78 155 / 0.08)` | `0 1px 2px rgb(0 0 0 / 0.4)`  | Cards          |
+| `shadow.md` | `0 8px 24px rgb(0 78 155 / 0.12)` | `0 8px 24px rgb(0 0 0 / 0.5)` | Menus, dialogs |
 
 Shadows are hard to see on dark backgrounds. In dark mode, also use `color.surface` and `color.border` to separate layers.
 
