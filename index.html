@@ -24,26 +24,46 @@
         daktika
       </a>
       <nav class="site-nav" aria-label="Main">
-        <a href="#course">Course</a>
-        <a href="#about">About</a>
-        <button class="button button-secondary theme-toggle" type="button" hidden></button>
+        <a class="nav-link" href="#course">Course</a>
+        <a class="nav-link" href="#about">About</a>
+        <button class="button button-secondary button-small theme-toggle" type="button" hidden></button>
       </nav>
     </div>
   </header>
 
   <main id="content">
-    <section class="hero">
-      <div class="container">
-        <p class="eyebrow">Tech training</p>
-        <h1>Prepare for the future</h1>
-        <p class="lead">Master high-demand tech skills with intensive training.</p>
-        <a class="button button-primary" href="#course">View course</a>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Tech training</p>
+          <h1 id="hero-title">Prepare for the <span class="highlight">future</span></h1>
+          <p class="lead">Master high-demand tech skills with intensive training.</p>
+          <div class="hero-actions">
+            <a class="button button-accent" href="#course">View course</a>
+            <a class="button button-ghost" href="#audience">See who it’s for</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Next cohort">
+          <p class="hero-card-label">Next cohort</p>
+          <p class="hero-card-title">Agentic Software Engineering for Developers</p>
+          <dl>
+            <div>
+              <dt>Dates</dt>
+              <dd><time datetime="2026-12-09">Dec 9</time>–<time datetime="2026-12-23">23, 2026</time></dd>
+            </div>
+            <div>
+              <dt>Program type</dt>
+              <dd>Live cohort, 6 live sessions (12 hours)</dd>
+            </div>
+          </dl>
+          <a class="hero-card-link" href="https://maven.com/jorgemiralles/agentic-software-engineering-for-developers">All details at maven.com <span aria-hidden="true">→</span></a>
+        </aside>
       </div>
     </section>
 
     <section class="section section-alt" id="course" aria-labelledby="course-title">
       <div class="container">
-        <article class="card program">
+        <article class="card program feature">
           <h2 id="course-title">Agentic Software Engineering for Developers</h2>
           <p>Ship verified AI-assisted code with strict guardrails and full control.</p>
           <dl>
@@ -61,10 +81,10 @@
       </div>
     </section>
 
-    <section class="section" aria-labelledby="audience-title">
+    <section class="section" id="audience" aria-labelledby="audience-title">
       <div class="container">
-        <h2 id="audience-title">Who is this for</h2>
-        <ul class="grid">
+        <h2 class="section-title" id="audience-title">Who is this for</h2>
+        <ul class="grid audience">
           <li class="card">
             <h3>Professional Developers</h3>
             <p>Moving from unpredictable AI outputs to directing guardrailed agents with full architectural control.</p>
@@ -84,7 +104,9 @@
     <section class="section section-alt" id="about" aria-labelledby="about-title">
       <div class="container">
         <div class="about">
-          <img src="assets/images/jorge-miralles.jpg" alt="Jorge Miralles" width="683" height="1024" loading="lazy">
+          <div class="about-photo">
+            <img src="assets/images/jorge-miralles.jpg" alt="Jorge Miralles" width="683" height="1024" loading="lazy">
+          </div>
           <div class="about-text">
             <h2 id="about-title">Building tomorrow’s developers</h2>
             <p>I’m Jorge Miralles, a Software Engineer, IT Trainer and the founder of Daktika Technologies SL, an EdTech startup. I have more than 15 years of experience building full-stack enterprise systems (C#, ASP.NET, Azure) and developing Machine Learning solutions in Python.</p>
@@ -93,7 +115,7 @@
           </div>
         </div>
 
-        <h3 class="benefits-title">What’s included</h3>
+        <h3 class="section-title benefits-title">What’s included</h3>
         <ol class="grid benefits">
           <li class="card">
             <span class="number" aria-hidden="true">01</span>
@@ -122,7 +144,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <address>© 2026 Daktika Technologies, S.L. - Street Ribiera 1, floor 1, Valencia, Spain</address>
+      <p>© 2026 Daktika Technologies, S.L.</p>
       <p><a href="privacy-policy/index.html">Privacy Policy</a> · Contact: <a href="mailto:info@daktika.com">info@daktika.com</a></p>
     </div>
   </footer>
